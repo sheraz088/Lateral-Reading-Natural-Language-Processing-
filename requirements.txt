@@ -1,0 +1,6 @@
+transformers
+nltk
+spacy
+sentence-transformers
+pandas
+torch
